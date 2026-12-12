@@ -1,0 +1,49 @@
+# Manuscript and paper-build artifacts (kept local only)
+/paper/
+scripts/verify_all.py
+scripts/generate_tables_and_figs.py
+scripts/harvest_and_verify_bib.py
+
+# Local inference binaries and model weights
+/tools/
+/models/
+*.gguf
+*.bin
+*.safetensors
+*.exe
+*.dll
+*.so
+*.dylib
+*.part
+*.zip
+
+# Python build, cache, and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Environment, IDE, and OS files
+.env
+.env.*
+.vscode/
+.idea/
+.agents/
+scratch/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+Desktop.ini

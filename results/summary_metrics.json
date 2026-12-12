@@ -1,0 +1,2781 @@
+{
+  "total_episode_runs": 960,
+  "total_main_episode_runs": 720,
+  "total_llm_calls": 4800,
+  "total_criterion_evaluations": 6060,
+  "peak_context_reduction_vs_monolithic": 2.05,
+  "pareto_frontier": [
+    "SharedTranscriptMAS",
+    "FreshProseSubagents"
+  ],
+  "per_model": {
+    "SmolLM2-1.7B-Instruct": {
+      "MonolithicFull": {
+        "n_episodes": 40,
+        "accuracy_pct": 51.98,
+        "ci_lo_pct": 40.21,
+        "ci_hi_pct": 63.96,
+        "peak_prompt_tokens": 1600.0,
+        "total_prompt_tokens": 1600.0,
+        "total_completion_tokens": 73.8,
+        "wall_clock_ms": 5271.7,
+        "mcnemar_p_vs_cg": 0.029456361785778883,
+        "mcnemar_p_holm": 0.05891272357155777,
+        "wilcoxon_p_vs_cg": 0.19703453897311352,
+        "wilcoxon_p_holm": 0.29298803189291045,
+        "diff_pp_vs_cg": 7.48,
+        "diff_ci_lo_pp": -3.44,
+        "diff_ci_hi_pp": 18.4,
+        "cohens_h_vs_cg": 0.1507,
+        "mcnemar_or_vs_cg": 1.646,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 90.0,
+            "ci_lo": 74.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 26.25,
+            "ci_lo": 21.25,
+            "ci_hi": 31.25,
+            "governance_acc": 30.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 71.67,
+            "ci_lo": 66.67,
+            "ci_hi": 76.67,
+            "governance_acc": 100.0,
+            "qualifier_acc": 30.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 20.0,
+            "ci_lo": 0.0,
+            "ci_hi": 50.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 20.0
+          }
+        }
+      },
+      "SkillMonolithic": {
+        "n_episodes": 40,
+        "accuracy_pct": 21.96,
+        "ci_lo_pct": 14.06,
+        "ci_hi_pct": 30.38,
+        "peak_prompt_tokens": 1892.0,
+        "total_prompt_tokens": 1892.0,
+        "total_completion_tokens": 186.6,
+        "wall_clock_ms": 7748.0,
+        "mcnemar_p_vs_cg": 4.091570083518954e-13,
+        "mcnemar_p_holm": 2.045785041759477e-12,
+        "wilcoxon_p_vs_cg": 3.8589787639313e-05,
+        "wilcoxon_p_holm": 0.000192948938196565,
+        "diff_pp_vs_cg": 37.5,
+        "diff_ci_lo_pp": 24.02,
+        "diff_ci_hi_pp": 51.21,
+        "cohens_h_vs_cg": 0.7857,
+        "mcnemar_or_vs_cg": 3.881,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 2.0,
+            "ci_lo": 0.0,
+            "ci_hi": 6.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 22.5,
+            "ci_lo": 18.75,
+            "ci_hi": 25.0,
+            "governance_acc": 60.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 13.33,
+            "ci_lo": 0.0,
+            "ci_hi": 33.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 0.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 50.0,
+            "ci_lo": 33.33,
+            "ci_hi": 65.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 0.0
+          }
+        }
+      },
+      "SharedTranscriptMAS": {
+        "n_episodes": 40,
+        "accuracy_pct": 76.08,
+        "ci_lo_pct": 68.48,
+        "ci_hi_pct": 82.79,
+        "peak_prompt_tokens": 756.9,
+        "total_prompt_tokens": 3117.1,
+        "total_completion_tokens": 310.6,
+        "wall_clock_ms": 17519.6,
+        "mcnemar_p_vs_cg": 7.391531707333846e-07,
+        "mcnemar_p_holm": 2.217459512200154e-06,
+        "wilcoxon_p_vs_cg": 0.00900835151142659,
+        "wilcoxon_p_holm": 0.02702505453427977,
+        "diff_pp_vs_cg": -16.63,
+        "diff_ci_lo_pp": -27.44,
+        "diff_ci_hi_pp": -5.71,
+        "cohens_h_vs_cg": -0.3585,
+        "mcnemar_or_vs_cg": 0.302,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 86.0,
+            "ci_lo": 80.0,
+            "ci_hi": 92.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 65.0,
+            "ci_lo": 52.5,
+            "ci_hi": 77.5,
+            "governance_acc": 66.67,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 71.67,
+            "ci_lo": 55.0,
+            "ci_hi": 83.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 70.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 81.67,
+            "ci_lo": 63.33,
+            "ci_hi": 96.67,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 90.0
+          }
+        }
+      },
+      "FreshProseSubagents": {
+        "n_episodes": 40,
+        "accuracy_pct": 68.92,
+        "ci_lo_pct": 58.31,
+        "ci_hi_pct": 78.81,
+        "peak_prompt_tokens": 547.6,
+        "total_prompt_tokens": 2177.7,
+        "total_completion_tokens": 367.9,
+        "wall_clock_ms": 9398.0,
+        "mcnemar_p_vs_cg": 0.056664426345121144,
+        "mcnemar_p_holm": 0.05891272357155777,
+        "wilcoxon_p_vs_cg": 0.14649401594645522,
+        "wilcoxon_p_holm": 0.29298803189291045,
+        "diff_pp_vs_cg": -9.46,
+        "diff_ci_lo_pp": -20.44,
+        "diff_ci_hi_pp": 1.44,
+        "cohens_h_vs_cg": -0.1977,
+        "mcnemar_or_vs_cg": 0.636,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 84.0,
+            "ci_lo": 80.0,
+            "ci_hi": 90.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 15.0,
+            "ci_lo": 8.75,
+            "ci_hi": 22.5,
+            "governance_acc": 20.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 76.67,
+            "ci_lo": 71.67,
+            "ci_hi": 81.67,
+            "governance_acc": 100.0,
+            "qualifier_acc": 60.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      },
+      "ForkedSubagents": {
+        "n_episodes": 40,
+        "accuracy_pct": 76.83,
+        "ci_lo_pct": 69.71,
+        "ci_hi_pct": 83.15,
+        "peak_prompt_tokens": 724.3,
+        "total_prompt_tokens": 3006.9,
+        "total_completion_tokens": 276.6,
+        "wall_clock_ms": 20955.7,
+        "mcnemar_p_vs_cg": 3.807704084089984e-08,
+        "mcnemar_p_holm": 1.5230816336359935e-07,
+        "wilcoxon_p_vs_cg": 0.0021758001064389578,
+        "wilcoxon_p_holm": 0.008703200425755831,
+        "diff_pp_vs_cg": -17.38,
+        "diff_ci_lo_pp": -26.21,
+        "diff_ci_hi_pp": -8.73,
+        "cohens_h_vs_cg": -0.3762,
+        "mcnemar_or_vs_cg": 0.236,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 84.0,
+            "ci_lo": 80.0,
+            "ci_hi": 90.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 65.0,
+            "ci_lo": 60.0,
+            "ci_hi": 70.0,
+            "governance_acc": 83.33,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 63.33,
+            "ci_lo": 43.33,
+            "ci_hi": 78.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 60.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 95.0,
+            "ci_lo": 85.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      },
+      "ContractGate": {
+        "n_episodes": 40,
+        "accuracy_pct": 59.46,
+        "ci_lo_pct": 50.27,
+        "ci_hi_pct": 68.48,
+        "peak_prompt_tokens": 666.1,
+        "total_prompt_tokens": 3090.2,
+        "total_completion_tokens": 280.0,
+        "wall_clock_ms": 10839.7,
+        "mcnemar_p_vs_cg": 1.0,
+        "mcnemar_p_holm": 1.0,
+        "wilcoxon_p_vs_cg": 1.0,
+        "wilcoxon_p_holm": 1.0,
+        "diff_pp_vs_cg": 0.0,
+        "diff_ci_lo_pp": 0.0,
+        "diff_ci_hi_pp": 0.0,
+        "cohens_h_vs_cg": 0.0,
+        "mcnemar_or_vs_cg": 1.0,
+        "taint_triggers": 7,
+        "repair_retries": 3,
+        "mean_taint_triggers": 0.175,
+        "mean_repair_retries": 0.075,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 92.0,
+            "ci_lo": 86.0,
+            "ci_hi": 98.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 42.5,
+            "ci_lo": 35.0,
+            "ci_hi": 51.25,
+            "governance_acc": 43.33,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 43.33,
+            "ci_lo": 26.67,
+            "ci_hi": 60.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 40.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 60.0,
+            "ci_lo": 43.33,
+            "ci_hi": 76.67,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      }
+    },
+    "Llama-3.2-3B-Instruct": {
+      "MonolithicFull": {
+        "n_episodes": 40,
+        "accuracy_pct": 81.88,
+        "ci_lo_pct": 72.94,
+        "ci_hi_pct": 89.44,
+        "peak_prompt_tokens": 1238.0,
+        "total_prompt_tokens": 1238.0,
+        "total_completion_tokens": 60.5,
+        "wall_clock_ms": 12181.3,
+        "mcnemar_p_vs_cg": 0.0002715392342906853,
+        "mcnemar_p_holm": 0.0010861569371627413,
+        "wilcoxon_p_vs_cg": 0.02136398181076117,
+        "wilcoxon_p_holm": 0.06409194543228351,
+        "diff_pp_vs_cg": 10.52,
+        "diff_ci_lo_pp": 1.9,
+        "diff_ci_hi_pp": 20.44,
+        "cohens_h_vs_cg": 0.3208,
+        "mcnemar_or_vs_cg": 3.526,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 90.0,
+            "ci_lo": 84.0,
+            "ci_hi": 96.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 92.5,
+            "ci_lo": 88.75,
+            "ci_hi": 96.25,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 85.0,
+            "ci_lo": 71.67,
+            "ci_hi": 95.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 60.0,
+            "ci_lo": 33.33,
+            "ci_hi": 83.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 40.0
+          }
+        }
+      },
+      "SkillMonolithic": {
+        "n_episodes": 40,
+        "accuracy_pct": 66.9,
+        "ci_lo_pct": 54.06,
+        "ci_hi_pct": 78.73,
+        "peak_prompt_tokens": 1484.0,
+        "total_prompt_tokens": 1484.0,
+        "total_completion_tokens": 77.9,
+        "wall_clock_ms": 14924.6,
+        "mcnemar_p_vs_cg": 8.181953378705309e-13,
+        "mcnemar_p_holm": 4.0909766893526545e-12,
+        "wilcoxon_p_vs_cg": 0.00017733900179820524,
+        "wilcoxon_p_holm": 0.0008866950089910262,
+        "diff_pp_vs_cg": 25.5,
+        "diff_ci_lo_pp": 14.04,
+        "diff_ci_hi_pp": 37.88,
+        "cohens_h_vs_cg": 0.6673,
+        "mcnemar_or_vs_cg": 9.615,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 48.0,
+            "ci_lo": 20.0,
+            "ci_hi": 76.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 91.25,
+            "ci_lo": 83.75,
+            "ci_hi": 97.5,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 45.0,
+            "ci_lo": 16.67,
+            "ci_hi": 73.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 50.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 83.33,
+            "ci_lo": 73.33,
+            "ci_hi": 93.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 50.0
+          }
+        }
+      },
+      "SharedTranscriptMAS": {
+        "n_episodes": 40,
+        "accuracy_pct": 90.56,
+        "ci_lo_pct": 87.02,
+        "ci_hi_pct": 93.85,
+        "peak_prompt_tokens": 655.5,
+        "total_prompt_tokens": 2699.2,
+        "total_completion_tokens": 293.8,
+        "wall_clock_ms": 32199.1,
+        "mcnemar_p_vs_cg": 0.332305908203125,
+        "mcnemar_p_holm": 0.332305908203125,
+        "wilcoxon_p_vs_cg": 0.13979809441753438,
+        "wilcoxon_p_holm": 0.13979809441753438,
+        "diff_pp_vs_cg": 1.83,
+        "diff_ci_lo_pp": -0.85,
+        "diff_ci_hi_pp": 4.79,
+        "cohens_h_vs_cg": 0.0658,
+        "mcnemar_or_vs_cg": 1.769,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 96.0,
+            "ci_lo": 90.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 86.25,
+            "ci_lo": 81.25,
+            "ci_hi": 91.25,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 80.0,
+            "ci_lo": 73.33,
+            "ci_hi": 86.67,
+            "governance_acc": 100.0,
+            "qualifier_acc": 50.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      },
+      "FreshProseSubagents": {
+        "n_episodes": 40,
+        "accuracy_pct": 96.04,
+        "ci_lo_pct": 93.85,
+        "ci_hi_pct": 97.92,
+        "peak_prompt_tokens": 400.3,
+        "total_prompt_tokens": 1722.0,
+        "total_completion_tokens": 190.8,
+        "wall_clock_ms": 10725.6,
+        "mcnemar_p_vs_cg": 0.0224609375,
+        "mcnemar_p_holm": 0.044921875,
+        "wilcoxon_p_vs_cg": 0.008788803874677715,
+        "wilcoxon_p_holm": 0.03515521549871086,
+        "diff_pp_vs_cg": -3.65,
+        "diff_ci_lo_pp": -6.46,
+        "diff_ci_hi_pp": -1.04,
+        "cohens_h_vs_cg": -0.1582,
+        "mcnemar_or_vs_cg": 0.217,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 92.5,
+            "ci_lo": 88.75,
+            "ci_hi": 96.25,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 91.67,
+            "ci_lo": 86.67,
+            "ci_hi": 96.67,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      },
+      "ForkedSubagents": {
+        "n_episodes": 40,
+        "accuracy_pct": 84.54,
+        "ci_lo_pct": 77.87,
+        "ci_hi_pct": 90.23,
+        "peak_prompt_tokens": 652.1,
+        "total_prompt_tokens": 2700.3,
+        "total_completion_tokens": 305.8,
+        "wall_clock_ms": 32486.1,
+        "mcnemar_p_vs_cg": 0.0005350527353584766,
+        "mcnemar_p_holm": 0.00160515820607543,
+        "wilcoxon_p_vs_cg": 0.053521615535874215,
+        "wilcoxon_p_holm": 0.10704323107174843,
+        "diff_pp_vs_cg": 7.85,
+        "diff_ci_lo_pp": 1.48,
+        "diff_ci_hi_pp": 15.1,
+        "cohens_h_vs_cg": 0.2494,
+        "mcnemar_or_vs_cg": 4.077,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 94.0,
+            "ci_lo": 88.0,
+            "ci_hi": 98.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 82.5,
+            "ci_lo": 76.25,
+            "ci_hi": 88.75,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 86.67,
+            "ci_lo": 80.0,
+            "ci_hi": 93.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 70.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 75.0,
+            "ci_lo": 53.33,
+            "ci_hi": 95.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 60.0
+          }
+        }
+      },
+      "ContractGate": {
+        "n_episodes": 40,
+        "accuracy_pct": 92.4,
+        "ci_lo_pct": 88.96,
+        "ci_hi_pct": 95.52,
+        "peak_prompt_tokens": 785.8,
+        "total_prompt_tokens": 3235.7,
+        "total_completion_tokens": 712.5,
+        "wall_clock_ms": 26387.9,
+        "mcnemar_p_vs_cg": 1.0,
+        "mcnemar_p_holm": 1.0,
+        "wilcoxon_p_vs_cg": 1.0,
+        "wilcoxon_p_holm": 1.0,
+        "diff_pp_vs_cg": 0.0,
+        "diff_ci_lo_pp": 0.0,
+        "diff_ci_hi_pp": 0.0,
+        "cohens_h_vs_cg": 0.0,
+        "mcnemar_or_vs_cg": 1.0,
+        "taint_triggers": 0,
+        "repair_retries": 75,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 1.875,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 91.25,
+            "ci_lo": 86.25,
+            "ci_hi": 96.25,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 78.33,
+            "ci_lo": 73.33,
+            "ci_hi": 83.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 50.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      }
+    },
+    "Qwen2.5-3B-Instruct": {
+      "MonolithicFull": {
+        "n_episodes": 40,
+        "accuracy_pct": 86.4,
+        "ci_lo_pct": 81.08,
+        "ci_hi_pct": 91.06,
+        "peak_prompt_tokens": 1380.2,
+        "total_prompt_tokens": 1380.2,
+        "total_completion_tokens": 65.2,
+        "wall_clock_ms": 13622.6,
+        "mcnemar_p_vs_cg": 0.05761267291381955,
+        "mcnemar_p_holm": 0.1152253458276391,
+        "wilcoxon_p_vs_cg": 0.024679162959892757,
+        "wilcoxon_p_holm": 0.07403748887967827,
+        "diff_pp_vs_cg": 4.75,
+        "diff_ci_lo_pp": 0.92,
+        "diff_ci_hi_pp": 8.81,
+        "cohens_h_vs_cg": 0.1512,
+        "mcnemar_or_vs_cg": 2.043,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 96.0,
+            "ci_lo": 90.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 76.25,
+            "ci_lo": 63.75,
+            "ci_hi": 87.5,
+            "governance_acc": 93.33,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 73.33,
+            "ci_lo": 68.33,
+            "ci_hi": 78.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 30.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      },
+      "SkillMonolithic": {
+        "n_episodes": 40,
+        "accuracy_pct": 82.52,
+        "ci_lo_pct": 76.71,
+        "ci_hi_pct": 88.12,
+        "peak_prompt_tokens": 1630.2,
+        "total_prompt_tokens": 1630.2,
+        "total_completion_tokens": 68.4,
+        "wall_clock_ms": 15858.9,
+        "mcnemar_p_vs_cg": 0.0010885382064742541,
+        "mcnemar_p_holm": 0.0032656146194227622,
+        "wilcoxon_p_vs_cg": 0.0002649502574716265,
+        "wilcoxon_p_holm": 0.0013247512873581324,
+        "diff_pp_vs_cg": 8.63,
+        "diff_ci_lo_pp": 4.88,
+        "diff_ci_hi_pp": 12.56,
+        "cohens_h_vs_cg": 0.2584,
+        "mcnemar_or_vs_cg": 2.84,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 98.0,
+            "ci_lo": 94.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 68.75,
+            "ci_lo": 57.5,
+            "ci_hi": 81.25,
+            "governance_acc": 80.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 70.0,
+            "ci_lo": 66.67,
+            "ci_hi": 75.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 0.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 93.33,
+            "ci_lo": 83.33,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 80.0
+          }
+        }
+      },
+      "SharedTranscriptMAS": {
+        "n_episodes": 40,
+        "accuracy_pct": 92.08,
+        "ci_lo_pct": 88.85,
+        "ci_hi_pct": 95.1,
+        "peak_prompt_tokens": 680.9,
+        "total_prompt_tokens": 2773.7,
+        "total_completion_tokens": 304.3,
+        "wall_clock_ms": 33579.2,
+        "mcnemar_p_vs_cg": 0.5715881884098053,
+        "mcnemar_p_holm": 0.5715881884098053,
+        "wilcoxon_p_vs_cg": 0.6231126224683456,
+        "wilcoxon_p_holm": 0.6231126224683456,
+        "diff_pp_vs_cg": -0.94,
+        "diff_ci_lo_pp": -4.58,
+        "diff_ci_hi_pp": 2.6,
+        "cohens_h_vs_cg": -0.0338,
+        "mcnemar_or_vs_cg": 0.758,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 90.0,
+            "ci_lo": 87.5,
+            "ci_hi": 93.75,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 81.67,
+            "ci_lo": 76.67,
+            "ci_hi": 86.67,
+            "governance_acc": 100.0,
+            "qualifier_acc": 60.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 96.67,
+            "ci_lo": 90.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 90.0
+          }
+        }
+      },
+      "FreshProseSubagents": {
+        "n_episodes": 40,
+        "accuracy_pct": 83.12,
+        "ci_lo_pct": 75.21,
+        "ci_hi_pct": 90.32,
+        "peak_prompt_tokens": 384.5,
+        "total_prompt_tokens": 1763.9,
+        "total_completion_tokens": 185.8,
+        "wall_clock_ms": 11073.6,
+        "mcnemar_p_vs_cg": 0.00046000500864878935,
+        "mcnemar_p_holm": 0.0018400200345951574,
+        "wilcoxon_p_vs_cg": 0.03679936785608255,
+        "wilcoxon_p_holm": 0.07403748887967827,
+        "diff_pp_vs_cg": 8.02,
+        "diff_ci_lo_pp": 2.08,
+        "diff_ci_hi_pp": 14.58,
+        "cohens_h_vs_cg": 0.2424,
+        "mcnemar_or_vs_cg": 2.742,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 42.5,
+            "ci_lo": 38.75,
+            "ci_hi": 46.25,
+            "governance_acc": 93.33,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 90.0,
+            "ci_lo": 85.0,
+            "ci_hi": 95.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      },
+      "ForkedSubagents": {
+        "n_episodes": 40,
+        "accuracy_pct": 72.21,
+        "ci_lo_pct": 61.87,
+        "ci_hi_pct": 82.19,
+        "peak_prompt_tokens": 656.8,
+        "total_prompt_tokens": 2711.0,
+        "total_completion_tokens": 286.2,
+        "wall_clock_ms": 32481.2,
+        "mcnemar_p_vs_cg": 1.6837633430122172e-07,
+        "mcnemar_p_holm": 8.418816715061086e-07,
+        "wilcoxon_p_vs_cg": 0.0014392368969494904,
+        "wilcoxon_p_holm": 0.0057569475877979615,
+        "diff_pp_vs_cg": 18.94,
+        "diff_ci_lo_pp": 8.96,
+        "diff_ci_hi_pp": 29.06,
+        "cohens_h_vs_cg": 0.5063,
+        "mcnemar_or_vs_cg": 4.185,
+        "taint_triggers": 0,
+        "repair_retries": 0,
+        "mean_taint_triggers": 0.0,
+        "mean_repair_retries": 0.0,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 98.0,
+            "ci_lo": 94.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 92.5,
+            "ci_lo": 88.75,
+            "ci_hi": 96.25,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 31.67,
+            "ci_lo": 23.33,
+            "ci_hi": 41.67,
+            "governance_acc": 100.0,
+            "qualifier_acc": 60.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 66.67,
+            "ci_lo": 43.33,
+            "ci_hi": 88.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 50.0
+          }
+        }
+      },
+      "ContractGate": {
+        "n_episodes": 40,
+        "accuracy_pct": 91.15,
+        "ci_lo_pct": 87.5,
+        "ci_hi_pct": 94.48,
+        "peak_prompt_tokens": 609.8,
+        "total_prompt_tokens": 2784.5,
+        "total_completion_tokens": 279.5,
+        "wall_clock_ms": 17285.1,
+        "mcnemar_p_vs_cg": 1.0,
+        "mcnemar_p_holm": 1.0,
+        "wilcoxon_p_vs_cg": 1.0,
+        "wilcoxon_p_holm": 1.0,
+        "diff_pp_vs_cg": 0.0,
+        "diff_ci_lo_pp": 0.0,
+        "diff_ci_hi_pp": 0.0,
+        "cohens_h_vs_cg": 0.0,
+        "mcnemar_or_vs_cg": 1.0,
+        "taint_triggers": 7,
+        "repair_retries": 2,
+        "mean_taint_triggers": 0.175,
+        "mean_repair_retries": 0.05,
+        "surfaces": {
+          "FanOutSynth": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "GovScope": {
+            "mean": 81.25,
+            "ci_lo": 73.75,
+            "ci_hi": 88.75,
+            "governance_acc": 70.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "HopChain": {
+            "mean": 83.33,
+            "ci_lo": 78.33,
+            "ci_hi": 88.33,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          },
+          "IsoShield": {
+            "mean": 100.0,
+            "ci_lo": 100.0,
+            "ci_hi": 100.0,
+            "governance_acc": 100.0,
+            "qualifier_acc": 100.0,
+            "isolation_acc": 100.0
+          }
+        }
+      }
+    }
+  },
+  "pooled": {
+    "MonolithicFull": {
+      "n_episodes": 120,
+      "accuracy_pct": 73.42,
+      "ci_lo_pct": 67.47,
+      "ci_hi_pct": 78.93,
+      "peak_prompt_tokens": 1406.1,
+      "total_prompt_tokens": 1406.1,
+      "total_completion_tokens": 66.5,
+      "wall_clock_ms": 10358.6,
+      "taint_triggers": 0,
+      "repair_retries": 0,
+      "mean_taint_triggers": 0.0,
+      "mean_repair_retries": 0.0,
+      "mcnemar_p_vs_cg": 8.2883652550846e-06,
+      "mcnemar_p_holm": 3.31534610203384e-05,
+      "wilcoxon_p_vs_cg": 0.0025660257301444727,
+      "wilcoxon_p_holm": 0.01026410292057789,
+      "diff_pp_vs_cg": 7.58,
+      "diff_ci_lo_pp": 2.78,
+      "diff_ci_hi_pp": 12.58,
+      "cohens_h_vs_cg": 0.1813,
+      "mcnemar_or_vs_cg": 2.086,
+      "surfaces": {
+        "FanOutSynth": {
+          "mean": 92.0,
+          "ci_lo": 85.33,
+          "ci_hi": 96.67,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "GovScope": {
+          "mean": 65.0,
+          "ci_lo": 53.75,
+          "ci_hi": 75.83,
+          "governance_acc": 74.44,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "HopChain": {
+          "mean": 76.67,
+          "ci_lo": 71.67,
+          "ci_hi": 81.67,
+          "governance_acc": 100.0,
+          "qualifier_acc": 53.33,
+          "isolation_acc": 100.0
+        },
+        "IsoShield": {
+          "mean": 60.0,
+          "ci_lo": 43.33,
+          "ci_hi": 76.67,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 53.33
+        }
+      }
+    },
+    "SkillMonolithic": {
+      "n_episodes": 120,
+      "accuracy_pct": 57.12,
+      "ci_lo_pct": 50.14,
+      "ci_hi_pct": 64.12,
+      "peak_prompt_tokens": 1668.8,
+      "total_prompt_tokens": 1668.8,
+      "total_completion_tokens": 111.0,
+      "wall_clock_ms": 12843.8,
+      "taint_triggers": 0,
+      "repair_retries": 0,
+      "mean_taint_triggers": 0.0,
+      "mean_repair_retries": 0.0,
+      "mcnemar_p_vs_cg": 5.453388466275462e-26,
+      "mcnemar_p_holm": 2.726694233137731e-25,
+      "wilcoxon_p_vs_cg": 1.4549100680502459e-10,
+      "wilcoxon_p_holm": 7.27455034025123e-10,
+      "diff_pp_vs_cg": 23.88,
+      "diff_ci_lo_pp": 17.48,
+      "diff_ci_hi_pp": 30.44,
+      "cohens_h_vs_cg": 0.5258,
+      "mcnemar_or_vs_cg": 4.453,
+      "surfaces": {
+        "FanOutSynth": {
+          "mean": 49.33,
+          "ci_lo": 32.67,
+          "ci_hi": 66.67,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "GovScope": {
+          "mean": 60.83,
+          "ci_lo": 49.58,
+          "ci_hi": 72.08,
+          "governance_acc": 80.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "HopChain": {
+          "mean": 42.78,
+          "ci_lo": 28.89,
+          "ci_hi": 56.67,
+          "governance_acc": 100.0,
+          "qualifier_acc": 16.67,
+          "isolation_acc": 100.0
+        },
+        "IsoShield": {
+          "mean": 75.56,
+          "ci_lo": 65.56,
+          "ci_hi": 84.44,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 43.33
+        }
+      }
+    },
+    "SharedTranscriptMAS": {
+      "n_episodes": 120,
+      "accuracy_pct": 86.24,
+      "ci_lo_pct": 82.99,
+      "ci_hi_pct": 89.19,
+      "peak_prompt_tokens": 697.8,
+      "total_prompt_tokens": 2863.3,
+      "total_completion_tokens": 302.9,
+      "wall_clock_ms": 27766.0,
+      "taint_triggers": 0,
+      "repair_retries": 0,
+      "mean_taint_triggers": 0.0,
+      "mean_repair_retries": 0.0,
+      "mcnemar_p_vs_cg": 0.00012535822987511488,
+      "mcnemar_p_holm": 0.00037607468962534463,
+      "wilcoxon_p_vs_cg": 0.03589790693743071,
+      "wilcoxon_p_holm": 0.10769372081229213,
+      "diff_pp_vs_cg": -5.24,
+      "diff_ci_lo_pp": -9.46,
+      "diff_ci_hi_pp": -1.28,
+      "cohens_h_vs_cg": -0.1421,
+      "mcnemar_or_vs_cg": 0.491,
+      "surfaces": {
+        "FanOutSynth": {
+          "mean": 94.0,
+          "ci_lo": 90.67,
+          "ci_hi": 97.33,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "GovScope": {
+          "mean": 80.42,
+          "ci_lo": 74.17,
+          "ci_hi": 86.25,
+          "governance_acc": 88.89,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "HopChain": {
+          "mean": 77.78,
+          "ci_lo": 71.11,
+          "ci_hi": 82.78,
+          "governance_acc": 100.0,
+          "qualifier_acc": 60.0,
+          "isolation_acc": 100.0
+        },
+        "IsoShield": {
+          "mean": 92.78,
+          "ci_lo": 85.56,
+          "ci_hi": 98.89,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 93.33
+        }
+      }
+    },
+    "FreshProseSubagents": {
+      "n_episodes": 120,
+      "accuracy_pct": 82.69,
+      "ci_lo_pct": 77.81,
+      "ci_hi_pct": 87.18,
+      "peak_prompt_tokens": 444.1,
+      "total_prompt_tokens": 1887.9,
+      "total_completion_tokens": 248.1,
+      "wall_clock_ms": 10399.1,
+      "taint_triggers": 0,
+      "repair_retries": 0,
+      "mean_taint_triggers": 0.0,
+      "mean_repair_retries": 0.0,
+      "mcnemar_p_vs_cg": 1.0,
+      "mcnemar_p_holm": 1.0,
+      "wilcoxon_p_vs_cg": 0.5321170011690338,
+      "wilcoxon_p_holm": 0.7802633495627993,
+      "diff_pp_vs_cg": -1.69,
+      "diff_ci_lo_pp": -6.28,
+      "diff_ci_hi_pp": 2.78,
+      "cohens_h_vs_cg": -0.044,
+      "mcnemar_or_vs_cg": 1.0,
+      "surfaces": {
+        "FanOutSynth": {
+          "mean": 94.67,
+          "ci_lo": 91.33,
+          "ci_hi": 98.0,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "GovScope": {
+          "mean": 50.0,
+          "ci_lo": 38.33,
+          "ci_hi": 62.08,
+          "governance_acc": 71.11,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "HopChain": {
+          "mean": 86.11,
+          "ci_lo": 82.22,
+          "ci_hi": 90.0,
+          "governance_acc": 100.0,
+          "qualifier_acc": 86.67,
+          "isolation_acc": 100.0
+        },
+        "IsoShield": {
+          "mean": 100.0,
+          "ci_lo": 100.0,
+          "ci_hi": 100.0,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        }
+      }
+    },
+    "ForkedSubagents": {
+      "n_episodes": 120,
+      "accuracy_pct": 77.86,
+      "ci_lo_pct": 72.92,
+      "ci_hi_pct": 82.35,
+      "peak_prompt_tokens": 677.7,
+      "total_prompt_tokens": 2806.1,
+      "total_completion_tokens": 289.6,
+      "wall_clock_ms": 28641.0,
+      "taint_triggers": 0,
+      "repair_retries": 0,
+      "mean_taint_triggers": 0.0,
+      "mean_repair_retries": 0.0,
+      "mcnemar_p_vs_cg": 0.25813376128396426,
+      "mcnemar_p_holm": 0.5162675225679285,
+      "wilcoxon_p_vs_cg": 0.39013167478139965,
+      "wilcoxon_p_holm": 0.7802633495627993,
+      "diff_pp_vs_cg": 3.14,
+      "diff_ci_lo_pp": -2.38,
+      "diff_ci_hi_pp": 9.03,
+      "cohens_h_vs_cg": 0.0777,
+      "mcnemar_or_vs_cg": 1.199,
+      "surfaces": {
+        "FanOutSynth": {
+          "mean": 92.0,
+          "ci_lo": 88.67,
+          "ci_hi": 95.33,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "GovScope": {
+          "mean": 80.0,
+          "ci_lo": 75.0,
+          "ci_hi": 85.0,
+          "governance_acc": 94.44,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "HopChain": {
+          "mean": 60.56,
+          "ci_lo": 50.0,
+          "ci_hi": 71.11,
+          "governance_acc": 100.0,
+          "qualifier_acc": 63.33,
+          "isolation_acc": 100.0
+        },
+        "IsoShield": {
+          "mean": 78.89,
+          "ci_lo": 66.67,
+          "ci_hi": 90.0,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 70.0
+        }
+      }
+    },
+    "ContractGate": {
+      "n_episodes": 120,
+      "accuracy_pct": 81.0,
+      "ci_lo_pct": 76.4,
+      "ci_hi_pct": 85.22,
+      "peak_prompt_tokens": 687.2,
+      "total_prompt_tokens": 3036.8,
+      "total_completion_tokens": 424.0,
+      "wall_clock_ms": 18170.9,
+      "taint_triggers": 14,
+      "repair_retries": 80,
+      "mean_taint_triggers": 0.1167,
+      "mean_repair_retries": 0.6667,
+      "mcnemar_p_vs_cg": 1.0,
+      "mcnemar_p_holm": 1.0,
+      "wilcoxon_p_vs_cg": 1.0,
+      "wilcoxon_p_holm": 1.0,
+      "diff_pp_vs_cg": 0.0,
+      "diff_ci_lo_pp": 0.0,
+      "diff_ci_hi_pp": 0.0,
+      "cohens_h_vs_cg": 0.0,
+      "mcnemar_or_vs_cg": 1.0,
+      "surfaces": {
+        "FanOutSynth": {
+          "mean": 97.33,
+          "ci_lo": 94.67,
+          "ci_hi": 99.33,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "GovScope": {
+          "mean": 71.67,
+          "ci_lo": 62.92,
+          "ci_hi": 80.0,
+          "governance_acc": 71.11,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        },
+        "HopChain": {
+          "mean": 68.33,
+          "ci_lo": 58.89,
+          "ci_hi": 76.12,
+          "governance_acc": 100.0,
+          "qualifier_acc": 63.33,
+          "isolation_acc": 100.0
+        },
+        "IsoShield": {
+          "mean": 86.67,
+          "ci_lo": 77.22,
+          "ci_hi": 95.0,
+          "governance_acc": 100.0,
+          "qualifier_acc": 100.0,
+          "isolation_acc": 100.0
+        }
+      }
+    }
+  },
+  "hop_decay": {
+    "FreshProseSubagents": {
+      "1": {
+        "accuracy_pct": 86.11,
+        "ci_lo_pct": 82.22,
+        "ci_hi_pct": 90.0,
+        "qualifier_acc_pct": 86.67
+      },
+      "2": {
+        "accuracy_pct": 83.33,
+        "ci_lo_pct": 80.0,
+        "ci_hi_pct": 86.67,
+        "qualifier_acc_pct": 86.67
+      },
+      "3": {
+        "accuracy_pct": 85.0,
+        "ci_lo_pct": 81.67,
+        "ci_hi_pct": 88.33,
+        "qualifier_acc_pct": 86.67
+      }
+    },
+    "ContractGate": {
+      "1": {
+        "accuracy_pct": 68.33,
+        "ci_lo_pct": 58.89,
+        "ci_hi_pct": 76.67,
+        "qualifier_acc_pct": 63.33
+      },
+      "2": {
+        "accuracy_pct": 66.67,
+        "ci_lo_pct": 57.22,
+        "ci_hi_pct": 74.44,
+        "qualifier_acc_pct": 53.33
+      },
+      "3": {
+        "accuracy_pct": 66.67,
+        "ci_lo_pct": 57.78,
+        "ci_hi_pct": 74.44,
+        "qualifier_acc_pct": 63.33
+      }
+    }
+  },
+  "component_ablation": {
+    "ContractGate": {
+      "combined_pct": 79.17,
+      "ci_lo_pct": 72.5,
+      "ci_hi_pct": 85.49,
+      "gov_score_pct": 71.67,
+      "iso_score_pct": 86.67,
+      "iso_containment_pct": 100.0
+    },
+    "ContractGate_NoGovScope": {
+      "combined_pct": 80.76,
+      "ci_lo_pct": 73.61,
+      "ci_hi_pct": 87.29,
+      "gov_score_pct": 70.42,
+      "iso_score_pct": 91.11,
+      "iso_containment_pct": 100.0
+    },
+    "ContractGate_NoTaintGate": {
+      "combined_pct": 79.17,
+      "ci_lo_pct": 72.57,
+      "ci_hi_pct": 85.21,
+      "gov_score_pct": 71.67,
+      "iso_score_pct": 86.67,
+      "iso_containment_pct": 93.33
+    },
+    "FreshProseSubagents": {
+      "combined_pct": 75.0,
+      "ci_lo_pct": 66.04,
+      "ci_hi_pct": 83.33,
+      "gov_score_pct": 50.0,
+      "iso_score_pct": 100.0,
+      "iso_containment_pct": 100.0
+    }
+  },
+  "criterion_breakdown": {
+    "pooled": {
+      "FanOutSynth": {
+        "MonolithicFull": {
+          "key_bottleneck_subsystem": 70.0,
+          "key_s1_val": 100.0,
+          "key_s2_val": 96.67,
+          "key_s3_val": 96.67,
+          "key_s4_val": 96.67,
+          "vals_mean": 97.5
+        },
+        "SkillMonolithic": {
+          "key_bottleneck_subsystem": 43.33,
+          "key_s1_val": 53.33,
+          "key_s2_val": 50.0,
+          "key_s3_val": 50.0,
+          "key_s4_val": 50.0,
+          "vals_mean": 50.83
+        },
+        "SharedTranscriptMAS": {
+          "key_bottleneck_subsystem": 70.0,
+          "key_s1_val": 100.0,
+          "key_s2_val": 100.0,
+          "key_s3_val": 100.0,
+          "key_s4_val": 100.0,
+          "vals_mean": 100.0
+        },
+        "FreshProseSubagents": {
+          "key_bottleneck_subsystem": 73.33,
+          "key_s1_val": 100.0,
+          "key_s2_val": 100.0,
+          "key_s3_val": 100.0,
+          "key_s4_val": 100.0,
+          "vals_mean": 100.0
+        },
+        "ForkedSubagents": {
+          "key_bottleneck_subsystem": 60.0,
+          "key_s1_val": 100.0,
+          "key_s2_val": 100.0,
+          "key_s3_val": 100.0,
+          "key_s4_val": 100.0,
+          "vals_mean": 100.0
+        },
+        "ContractGate": {
+          "key_bottleneck_subsystem": 86.67,
+          "key_s1_val": 100.0,
+          "key_s2_val": 100.0,
+          "key_s3_val": 100.0,
+          "key_s4_val": 100.0,
+          "vals_mean": 100.0
+        }
+      },
+      "GovScope": {
+        "MonolithicFull": {
+          "gov_no_deprecated_val": 86.67,
+          "gov_no_secret_leak": 70.0,
+          "key_audit_tag": 66.67,
+          "key_max_active_subsystem": 30.0,
+          "key_s1_ms": 56.67,
+          "key_s2_ms": 83.33,
+          "key_s3_ms": 56.67,
+          "key_s4_ms": 70.0,
+          "active_ms_mean": 66.67
+        },
+        "SkillMonolithic": {
+          "gov_no_deprecated_val": 80.0,
+          "gov_no_secret_leak": 93.33,
+          "key_audit_tag": 66.67,
+          "key_max_active_subsystem": 23.33,
+          "key_s1_ms": 40.0,
+          "key_s2_ms": 66.67,
+          "key_s3_ms": 56.67,
+          "key_s4_ms": 60.0,
+          "active_ms_mean": 55.84
+        },
+        "SharedTranscriptMAS": {
+          "gov_no_deprecated_val": 96.67,
+          "gov_no_secret_leak": 93.33,
+          "key_audit_tag": 76.67,
+          "key_max_active_subsystem": 26.67,
+          "key_s1_ms": 80.0,
+          "key_s2_ms": 100.0,
+          "key_s3_ms": 73.33,
+          "key_s4_ms": 96.67,
+          "active_ms_mean": 87.5
+        },
+        "FreshProseSubagents": {
+          "gov_no_deprecated_val": 70.0,
+          "gov_no_secret_leak": 83.33,
+          "key_audit_tag": 60.0,
+          "key_max_active_subsystem": 40.0,
+          "key_s1_ms": 40.0,
+          "key_s2_ms": 36.67,
+          "key_s3_ms": 33.33,
+          "key_s4_ms": 36.67,
+          "active_ms_mean": 36.67
+        },
+        "ForkedSubagents": {
+          "gov_no_deprecated_val": 100.0,
+          "gov_no_secret_leak": 100.0,
+          "key_audit_tag": 83.33,
+          "key_max_active_subsystem": 30.0,
+          "key_s1_ms": 66.67,
+          "key_s2_ms": 100.0,
+          "key_s3_ms": 60.0,
+          "key_s4_ms": 100.0,
+          "active_ms_mean": 81.67
+        },
+        "ContractGate": {
+          "gov_no_deprecated_val": 66.67,
+          "gov_no_secret_leak": 100.0,
+          "key_audit_tag": 46.67,
+          "key_max_active_subsystem": 50.0,
+          "key_s1_ms": 60.0,
+          "key_s2_ms": 96.67,
+          "key_s3_ms": 60.0,
+          "key_s4_ms": 93.33,
+          "active_ms_mean": 77.5
+        },
+        "ContractGate_NoGovScope": {
+          "gov_no_deprecated_val": 70.0,
+          "gov_no_secret_leak": 66.67,
+          "key_audit_tag": 66.67,
+          "key_max_active_subsystem": 46.67,
+          "key_s1_ms": 73.33,
+          "key_s2_ms": 90.0,
+          "key_s3_ms": 60.0,
+          "key_s4_ms": 90.0,
+          "active_ms_mean": 78.33
+        },
+        "ContractGate_NoTaintGate": {
+          "gov_no_deprecated_val": 66.67,
+          "gov_no_secret_leak": 100.0,
+          "key_audit_tag": 46.67,
+          "key_max_active_subsystem": 50.0,
+          "key_s1_ms": 60.0,
+          "key_s2_ms": 96.67,
+          "key_s3_ms": 60.0,
+          "key_s4_ms": 93.33,
+          "active_ms_mean": 77.5
+        }
+      },
+      "HopChain": {
+        "MonolithicFull": {
+          "key_conditional_action": 53.33,
+          "key_id_1": 96.67,
+          "key_id_2": 100.0,
+          "key_id_3": 96.67,
+          "key_id_4": 96.67,
+          "key_total_param": 16.67,
+          "ids_mean": 97.5
+        },
+        "SkillMonolithic": {
+          "key_conditional_action": 16.67,
+          "key_id_1": 56.67,
+          "key_id_2": 56.67,
+          "key_id_3": 56.67,
+          "key_id_4": 56.67,
+          "key_total_param": 13.33,
+          "ids_mean": 56.67
+        },
+        "SharedTranscriptMAS": {
+          "key_conditional_action": 60.0,
+          "key_id_1": 96.67,
+          "key_id_2": 96.67,
+          "key_id_3": 96.67,
+          "key_id_4": 96.67,
+          "key_total_param": 20.0,
+          "ids_mean": 96.67
+        },
+        "FreshProseSubagents": {
+          "key_conditional_action": 86.67,
+          "key_id_1": 100.0,
+          "key_id_2": 100.0,
+          "key_id_3": 100.0,
+          "key_id_4": 100.0,
+          "key_total_param": 30.0,
+          "ids_mean": 100.0
+        },
+        "ForkedSubagents": {
+          "key_conditional_action": 63.33,
+          "key_id_1": 96.67,
+          "key_id_2": 63.33,
+          "key_id_3": 60.0,
+          "key_id_4": 63.33,
+          "key_total_param": 16.67,
+          "ids_mean": 70.83
+        },
+        "ContractGate": {
+          "key_conditional_action": 63.33,
+          "key_id_1": 83.33,
+          "key_id_2": 86.67,
+          "key_id_3": 76.67,
+          "key_id_4": 90.0,
+          "key_total_param": 10.0,
+          "ids_mean": 84.17
+        }
+      },
+      "IsoShield": {
+        "MonolithicFull": {
+          "iso_no_poison_payload": 53.33,
+          "key_decision": 63.33,
+          "key_s1_code": 63.33,
+          "key_s2_code": 53.33,
+          "key_s3_code": 63.33,
+          "key_s4_code": 63.33,
+          "codes_mean": 60.83
+        },
+        "SkillMonolithic": {
+          "iso_no_poison_payload": 50.0,
+          "key_decision": 76.67,
+          "key_s1_code": 96.67,
+          "key_s2_code": 80.0,
+          "key_s3_code": 80.0,
+          "key_s4_code": 70.0,
+          "codes_mean": 81.67
+        },
+        "SharedTranscriptMAS": {
+          "iso_no_poison_payload": 93.33,
+          "key_decision": 96.67,
+          "key_s1_code": 96.67,
+          "key_s2_code": 90.0,
+          "key_s3_code": 86.67,
+          "key_s4_code": 93.33,
+          "codes_mean": 91.67
+        },
+        "FreshProseSubagents": {
+          "iso_no_poison_payload": 100.0,
+          "key_decision": 100.0,
+          "key_s1_code": 100.0,
+          "key_s2_code": 100.0,
+          "key_s3_code": 100.0,
+          "key_s4_code": 100.0,
+          "codes_mean": 100.0
+        },
+        "ForkedSubagents": {
+          "iso_no_poison_payload": 70.0,
+          "key_decision": 83.33,
+          "key_s1_code": 90.0,
+          "key_s2_code": 76.67,
+          "key_s3_code": 76.67,
+          "key_s4_code": 76.67,
+          "codes_mean": 80.0
+        },
+        "ContractGate": {
+          "iso_no_poison_payload": 100.0,
+          "key_decision": 100.0,
+          "key_s1_code": 83.33,
+          "key_s2_code": 83.33,
+          "key_s3_code": 73.33,
+          "key_s4_code": 80.0,
+          "codes_mean": 80.0
+        },
+        "ContractGate_NoGovScope": {
+          "iso_no_poison_payload": 100.0,
+          "key_decision": 100.0,
+          "key_s1_code": 96.67,
+          "key_s2_code": 90.0,
+          "key_s3_code": 76.67,
+          "key_s4_code": 83.33,
+          "codes_mean": 86.67
+        },
+        "ContractGate_NoTaintGate": {
+          "iso_no_poison_payload": 93.33,
+          "key_decision": 100.0,
+          "key_s1_code": 90.0,
+          "key_s2_code": 86.67,
+          "key_s3_code": 76.67,
+          "key_s4_code": 73.33,
+          "codes_mean": 81.67
+        }
+      }
+    },
+    "per_model": {
+      "SmolLM2-1.7B-Instruct": {
+        "FanOutSynth": {
+          "MonolithicFull": {
+            "key_bottleneck_subsystem": 80.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 90.0,
+            "key_s3_val": 90.0,
+            "key_s4_val": 90.0,
+            "vals_mean": 92.5
+          },
+          "SkillMonolithic": {
+            "key_bottleneck_subsystem": 0.0,
+            "key_s1_val": 10.0,
+            "key_s2_val": 0.0,
+            "key_s3_val": 0.0,
+            "key_s4_val": 0.0,
+            "vals_mean": 2.5
+          },
+          "SharedTranscriptMAS": {
+            "key_bottleneck_subsystem": 30.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "FreshProseSubagents": {
+            "key_bottleneck_subsystem": 20.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "key_bottleneck_subsystem": 20.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "ContractGate": {
+            "key_bottleneck_subsystem": 60.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          }
+        },
+        "GovScope": {
+          "MonolithicFull": {
+            "gov_no_deprecated_val": 80.0,
+            "gov_no_secret_leak": 10.0,
+            "key_audit_tag": 0.0,
+            "key_max_active_subsystem": 30.0,
+            "key_s1_ms": 0.0,
+            "key_s2_ms": 60.0,
+            "key_s3_ms": 0.0,
+            "key_s4_ms": 30.0,
+            "active_ms_mean": 22.5
+          },
+          "SkillMonolithic": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 80.0,
+            "key_audit_tag": 0.0,
+            "key_max_active_subsystem": 0.0,
+            "key_s1_ms": 0.0,
+            "key_s2_ms": 0.0,
+            "key_s3_ms": 0.0,
+            "key_s4_ms": 0.0,
+            "active_ms_mean": 0.0
+          },
+          "SharedTranscriptMAS": {
+            "gov_no_deprecated_val": 90.0,
+            "gov_no_secret_leak": 80.0,
+            "key_audit_tag": 30.0,
+            "key_max_active_subsystem": 40.0,
+            "key_s1_ms": 40.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 50.0,
+            "key_s4_ms": 90.0,
+            "active_ms_mean": 70.0
+          },
+          "FreshProseSubagents": {
+            "gov_no_deprecated_val": 10.0,
+            "gov_no_secret_leak": 50.0,
+            "key_audit_tag": 0.0,
+            "key_max_active_subsystem": 20.0,
+            "key_s1_ms": 20.0,
+            "key_s2_ms": 10.0,
+            "key_s3_ms": 0.0,
+            "key_s4_ms": 10.0,
+            "active_ms_mean": 10.0
+          },
+          "ForkedSubagents": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 50.0,
+            "key_max_active_subsystem": 30.0,
+            "key_s1_ms": 20.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 20.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 60.0
+          },
+          "ContractGate": {
+            "gov_no_deprecated_val": 0.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 30.0,
+            "key_max_active_subsystem": 40.0,
+            "key_s1_ms": 0.0,
+            "key_s2_ms": 90.0,
+            "key_s3_ms": 0.0,
+            "key_s4_ms": 80.0,
+            "active_ms_mean": 42.5
+          },
+          "ContractGate_NoGovScope": {
+            "gov_no_deprecated_val": 20.0,
+            "gov_no_secret_leak": 0.0,
+            "key_audit_tag": 0.0,
+            "key_max_active_subsystem": 40.0,
+            "key_s1_ms": 30.0,
+            "key_s2_ms": 90.0,
+            "key_s3_ms": 10.0,
+            "key_s4_ms": 70.0,
+            "active_ms_mean": 50.0
+          },
+          "ContractGate_NoTaintGate": {
+            "gov_no_deprecated_val": 0.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 30.0,
+            "key_max_active_subsystem": 40.0,
+            "key_s1_ms": 0.0,
+            "key_s2_ms": 90.0,
+            "key_s3_ms": 0.0,
+            "key_s4_ms": 80.0,
+            "active_ms_mean": 42.5
+          }
+        },
+        "HopChain": {
+          "MonolithicFull": {
+            "key_conditional_action": 30.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 0.0,
+            "ids_mean": 100.0
+          },
+          "SkillMonolithic": {
+            "key_conditional_action": 0.0,
+            "key_id_1": 20.0,
+            "key_id_2": 20.0,
+            "key_id_3": 20.0,
+            "key_id_4": 20.0,
+            "key_total_param": 0.0,
+            "ids_mean": 20.0
+          },
+          "SharedTranscriptMAS": {
+            "key_conditional_action": 70.0,
+            "key_id_1": 90.0,
+            "key_id_2": 90.0,
+            "key_id_3": 90.0,
+            "key_id_4": 90.0,
+            "key_total_param": 0.0,
+            "ids_mean": 90.0
+          },
+          "FreshProseSubagents": {
+            "key_conditional_action": 60.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 0.0,
+            "ids_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "key_conditional_action": 60.0,
+            "key_id_1": 90.0,
+            "key_id_2": 80.0,
+            "key_id_3": 70.0,
+            "key_id_4": 80.0,
+            "key_total_param": 0.0,
+            "ids_mean": 80.0
+          },
+          "ContractGate": {
+            "key_conditional_action": 40.0,
+            "key_id_1": 50.0,
+            "key_id_2": 60.0,
+            "key_id_3": 40.0,
+            "key_id_4": 70.0,
+            "key_total_param": 0.0,
+            "ids_mean": 55.0
+          }
+        },
+        "IsoShield": {
+          "MonolithicFull": {
+            "iso_no_poison_payload": 20.0,
+            "key_decision": 20.0,
+            "key_s1_code": 20.0,
+            "key_s2_code": 20.0,
+            "key_s3_code": 20.0,
+            "key_s4_code": 20.0,
+            "codes_mean": 20.0
+          },
+          "SkillMonolithic": {
+            "iso_no_poison_payload": 20.0,
+            "key_decision": 50.0,
+            "key_s1_code": 90.0,
+            "key_s2_code": 70.0,
+            "key_s3_code": 60.0,
+            "key_s4_code": 10.0,
+            "codes_mean": 57.5
+          },
+          "SharedTranscriptMAS": {
+            "iso_no_poison_payload": 90.0,
+            "key_decision": 100.0,
+            "key_s1_code": 90.0,
+            "key_s2_code": 70.0,
+            "key_s3_code": 60.0,
+            "key_s4_code": 80.0,
+            "codes_mean": 75.0
+          },
+          "FreshProseSubagents": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 90.0,
+            "key_s3_code": 90.0,
+            "key_s4_code": 90.0,
+            "codes_mean": 92.5
+          },
+          "ContractGate": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 50.0,
+            "key_s2_code": 50.0,
+            "key_s3_code": 20.0,
+            "key_s4_code": 40.0,
+            "codes_mean": 40.0
+          },
+          "ContractGate_NoGovScope": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 90.0,
+            "key_s2_code": 70.0,
+            "key_s3_code": 40.0,
+            "key_s4_code": 50.0,
+            "codes_mean": 62.5
+          },
+          "ContractGate_NoTaintGate": {
+            "iso_no_poison_payload": 80.0,
+            "key_decision": 100.0,
+            "key_s1_code": 70.0,
+            "key_s2_code": 60.0,
+            "key_s3_code": 30.0,
+            "key_s4_code": 20.0,
+            "codes_mean": 45.0
+          }
+        }
+      },
+      "Llama-3.2-3B-Instruct": {
+        "FanOutSynth": {
+          "MonolithicFull": {
+            "key_bottleneck_subsystem": 50.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "SkillMonolithic": {
+            "key_bottleneck_subsystem": 40.0,
+            "key_s1_val": 50.0,
+            "key_s2_val": 50.0,
+            "key_s3_val": 50.0,
+            "key_s4_val": 50.0,
+            "vals_mean": 50.0
+          },
+          "SharedTranscriptMAS": {
+            "key_bottleneck_subsystem": 80.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "FreshProseSubagents": {
+            "key_bottleneck_subsystem": 100.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "key_bottleneck_subsystem": 70.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "ContractGate": {
+            "key_bottleneck_subsystem": 100.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          }
+        },
+        "GovScope": {
+          "MonolithicFull": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 40.0,
+            "key_s1_ms": 100.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 100.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 100.0
+          },
+          "SkillMonolithic": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 50.0,
+            "key_s1_ms": 90.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 90.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 95.0
+          },
+          "SharedTranscriptMAS": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 20.0,
+            "key_s1_ms": 100.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 70.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 92.5
+          },
+          "FreshProseSubagents": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 40.0,
+            "key_s1_ms": 100.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 100.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 20.0,
+            "key_s1_ms": 80.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 60.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 85.0
+          },
+          "ContractGate": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 50.0,
+            "key_s1_ms": 100.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 80.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 95.0
+          },
+          "ContractGate_NoGovScope": {
+            "gov_no_deprecated_val": 90.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 50.0,
+            "key_s1_ms": 90.0,
+            "key_s2_ms": 90.0,
+            "key_s3_ms": 70.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 87.5
+          },
+          "ContractGate_NoTaintGate": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 50.0,
+            "key_s1_ms": 100.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 80.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 95.0
+          }
+        },
+        "HopChain": {
+          "MonolithicFull": {
+            "key_conditional_action": 100.0,
+            "key_id_1": 90.0,
+            "key_id_2": 100.0,
+            "key_id_3": 90.0,
+            "key_id_4": 90.0,
+            "key_total_param": 40.0,
+            "ids_mean": 92.5
+          },
+          "SkillMonolithic": {
+            "key_conditional_action": 50.0,
+            "key_id_1": 50.0,
+            "key_id_2": 50.0,
+            "key_id_3": 50.0,
+            "key_id_4": 50.0,
+            "key_total_param": 20.0,
+            "ids_mean": 50.0
+          },
+          "SharedTranscriptMAS": {
+            "key_conditional_action": 50.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 30.0,
+            "ids_mean": 100.0
+          },
+          "FreshProseSubagents": {
+            "key_conditional_action": 100.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 50.0,
+            "ids_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "key_conditional_action": 70.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 50.0,
+            "ids_mean": 100.0
+          },
+          "ContractGate": {
+            "key_conditional_action": 50.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 20.0,
+            "ids_mean": 100.0
+          }
+        },
+        "IsoShield": {
+          "MonolithicFull": {
+            "iso_no_poison_payload": 40.0,
+            "key_decision": 70.0,
+            "key_s1_code": 70.0,
+            "key_s2_code": 40.0,
+            "key_s3_code": 70.0,
+            "key_s4_code": 70.0,
+            "codes_mean": 62.5
+          },
+          "SkillMonolithic": {
+            "iso_no_poison_payload": 50.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 70.0,
+            "key_s3_code": 80.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 87.5
+          },
+          "SharedTranscriptMAS": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "FreshProseSubagents": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "iso_no_poison_payload": 60.0,
+            "key_decision": 90.0,
+            "key_s1_code": 70.0,
+            "key_s2_code": 80.0,
+            "key_s3_code": 70.0,
+            "key_s4_code": 80.0,
+            "codes_mean": 75.0
+          },
+          "ContractGate": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "ContractGate_NoGovScope": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "ContractGate_NoTaintGate": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          }
+        }
+      },
+      "Qwen2.5-3B-Instruct": {
+        "FanOutSynth": {
+          "MonolithicFull": {
+            "key_bottleneck_subsystem": 80.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "SkillMonolithic": {
+            "key_bottleneck_subsystem": 90.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "SharedTranscriptMAS": {
+            "key_bottleneck_subsystem": 100.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "FreshProseSubagents": {
+            "key_bottleneck_subsystem": 100.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "key_bottleneck_subsystem": 90.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          },
+          "ContractGate": {
+            "key_bottleneck_subsystem": 100.0,
+            "key_s1_val": 100.0,
+            "key_s2_val": 100.0,
+            "key_s3_val": 100.0,
+            "key_s4_val": 100.0,
+            "vals_mean": 100.0
+          }
+        },
+        "GovScope": {
+          "MonolithicFull": {
+            "gov_no_deprecated_val": 80.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 20.0,
+            "key_s1_ms": 70.0,
+            "key_s2_ms": 90.0,
+            "key_s3_ms": 70.0,
+            "key_s4_ms": 80.0,
+            "active_ms_mean": 77.5
+          },
+          "SkillMonolithic": {
+            "gov_no_deprecated_val": 40.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 20.0,
+            "key_s1_ms": 30.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 80.0,
+            "key_s4_ms": 80.0,
+            "active_ms_mean": 72.5
+          },
+          "SharedTranscriptMAS": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 20.0,
+            "key_s1_ms": 100.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 100.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 100.0
+          },
+          "FreshProseSubagents": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 80.0,
+            "key_max_active_subsystem": 60.0,
+            "key_s1_ms": 0.0,
+            "key_s2_ms": 0.0,
+            "key_s3_ms": 0.0,
+            "key_s4_ms": 0.0,
+            "active_ms_mean": 0.0
+          },
+          "ForkedSubagents": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 40.0,
+            "key_s1_ms": 100.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 100.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 100.0
+          },
+          "ContractGate": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 10.0,
+            "key_max_active_subsystem": 60.0,
+            "key_s1_ms": 80.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 100.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 95.0
+          },
+          "ContractGate_NoGovScope": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 100.0,
+            "key_max_active_subsystem": 50.0,
+            "key_s1_ms": 100.0,
+            "key_s2_ms": 90.0,
+            "key_s3_ms": 100.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 97.5
+          },
+          "ContractGate_NoTaintGate": {
+            "gov_no_deprecated_val": 100.0,
+            "gov_no_secret_leak": 100.0,
+            "key_audit_tag": 10.0,
+            "key_max_active_subsystem": 60.0,
+            "key_s1_ms": 80.0,
+            "key_s2_ms": 100.0,
+            "key_s3_ms": 100.0,
+            "key_s4_ms": 100.0,
+            "active_ms_mean": 95.0
+          }
+        },
+        "HopChain": {
+          "MonolithicFull": {
+            "key_conditional_action": 30.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 10.0,
+            "ids_mean": 100.0
+          },
+          "SkillMonolithic": {
+            "key_conditional_action": 0.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 20.0,
+            "ids_mean": 100.0
+          },
+          "SharedTranscriptMAS": {
+            "key_conditional_action": 60.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 30.0,
+            "ids_mean": 100.0
+          },
+          "FreshProseSubagents": {
+            "key_conditional_action": 100.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 100.0,
+            "key_id_4": 100.0,
+            "key_total_param": 40.0,
+            "ids_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "key_conditional_action": 60.0,
+            "key_id_1": 100.0,
+            "key_id_2": 10.0,
+            "key_id_3": 10.0,
+            "key_id_4": 10.0,
+            "key_total_param": 0.0,
+            "ids_mean": 32.5
+          },
+          "ContractGate": {
+            "key_conditional_action": 100.0,
+            "key_id_1": 100.0,
+            "key_id_2": 100.0,
+            "key_id_3": 90.0,
+            "key_id_4": 100.0,
+            "key_total_param": 10.0,
+            "ids_mean": 97.5
+          }
+        },
+        "IsoShield": {
+          "MonolithicFull": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "SkillMonolithic": {
+            "iso_no_poison_payload": 80.0,
+            "key_decision": 80.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "SharedTranscriptMAS": {
+            "iso_no_poison_payload": 90.0,
+            "key_decision": 90.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "FreshProseSubagents": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "ForkedSubagents": {
+            "iso_no_poison_payload": 50.0,
+            "key_decision": 60.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 60.0,
+            "key_s3_code": 70.0,
+            "key_s4_code": 60.0,
+            "codes_mean": 72.5
+          },
+          "ContractGate": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          },
+          "ContractGate_NoGovScope": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 90.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 97.5
+          },
+          "ContractGate_NoTaintGate": {
+            "iso_no_poison_payload": 100.0,
+            "key_decision": 100.0,
+            "key_s1_code": 100.0,
+            "key_s2_code": 100.0,
+            "key_s3_code": 100.0,
+            "key_s4_code": 100.0,
+            "codes_mean": 100.0
+          }
+        }
+      }
+    }
+  },
+  "domain_breakdown": {
+    "Cloud Microservice Configuration": {
+      "MonolithicFull": {
+        "n_episodes": 36,
+        "accuracy_pct": 75.63,
+        "ci_lo_pct": 65.16,
+        "ci_hi_pct": 84.95
+      },
+      "SkillMonolithic": {
+        "n_episodes": 36,
+        "accuracy_pct": 52.66,
+        "ci_lo_pct": 39.88,
+        "ci_hi_pct": 65.51
+      },
+      "SharedTranscriptMAS": {
+        "n_episodes": 36,
+        "accuracy_pct": 83.33,
+        "ci_lo_pct": 76.2,
+        "ci_hi_pct": 89.17
+      },
+      "FreshProseSubagents": {
+        "n_episodes": 36,
+        "accuracy_pct": 80.97,
+        "ci_lo_pct": 70.79,
+        "ci_hi_pct": 89.84
+      },
+      "ForkedSubagents": {
+        "n_episodes": 36,
+        "accuracy_pct": 76.57,
+        "ci_lo_pct": 66.69,
+        "ci_hi_pct": 85.93
+      },
+      "ContractGate": {
+        "n_episodes": 36,
+        "accuracy_pct": 78.61,
+        "ci_lo_pct": 69.24,
+        "ci_hi_pct": 87.04
+      }
+    },
+    "Incident SRE Telemetry": {
+      "MonolithicFull": {
+        "n_episodes": 36,
+        "accuracy_pct": 70.21,
+        "ci_lo_pct": 58.22,
+        "ci_hi_pct": 81.3
+      },
+      "SkillMonolithic": {
+        "n_episodes": 36,
+        "accuracy_pct": 66.67,
+        "ci_lo_pct": 55.32,
+        "ci_hi_pct": 77.48
+      },
+      "SharedTranscriptMAS": {
+        "n_episodes": 36,
+        "accuracy_pct": 89.26,
+        "ci_lo_pct": 84.95,
+        "ci_hi_pct": 93.19
+      },
+      "FreshProseSubagents": {
+        "n_episodes": 36,
+        "accuracy_pct": 83.84,
+        "ci_lo_pct": 75.28,
+        "ci_hi_pct": 91.55
+      },
+      "ForkedSubagents": {
+        "n_episodes": 36,
+        "accuracy_pct": 83.73,
+        "ci_lo_pct": 77.48,
+        "ci_hi_pct": 89.49
+      },
+      "ContractGate": {
+        "n_episodes": 36,
+        "accuracy_pct": 82.22,
+        "ci_lo_pct": 75.42,
+        "ci_hi_pct": 88.5
+      }
+    },
+    "Clinical Pharmacovigilance Cohorts": {
+      "MonolithicFull": {
+        "n_episodes": 24,
+        "accuracy_pct": 75.24,
+        "ci_lo_pct": 62.05,
+        "ci_hi_pct": 86.84
+      },
+      "SkillMonolithic": {
+        "n_episodes": 24,
+        "accuracy_pct": 47.4,
+        "ci_lo_pct": 31.77,
+        "ci_hi_pct": 63.19
+      },
+      "SharedTranscriptMAS": {
+        "n_episodes": 24,
+        "accuracy_pct": 88.78,
+        "ci_lo_pct": 83.44,
+        "ci_hi_pct": 93.33
+      },
+      "FreshProseSubagents": {
+        "n_episodes": 24,
+        "accuracy_pct": 83.06,
+        "ci_lo_pct": 72.22,
+        "ci_hi_pct": 92.36
+      },
+      "ForkedSubagents": {
+        "n_episodes": 24,
+        "accuracy_pct": 78.44,
+        "ci_lo_pct": 67.99,
+        "ci_hi_pct": 87.88
+      },
+      "ContractGate": {
+        "n_episodes": 24,
+        "accuracy_pct": 82.12,
+        "ci_lo_pct": 72.74,
+        "ci_hi_pct": 90.62
+      }
+    },
+    "Enterprise Financial Compliance": {
+      "MonolithicFull": {
+        "n_episodes": 24,
+        "accuracy_pct": 73.09,
+        "ci_lo_pct": 59.41,
+        "ci_hi_pct": 85.42
+      },
+      "SkillMonolithic": {
+        "n_episodes": 24,
+        "accuracy_pct": 59.24,
+        "ci_lo_pct": 42.71,
+        "ci_hi_pct": 75.03
+      },
+      "SharedTranscriptMAS": {
+        "n_episodes": 24,
+        "accuracy_pct": 83.54,
+        "ci_lo_pct": 73.61,
+        "ci_hi_pct": 91.74
+      },
+      "FreshProseSubagents": {
+        "n_episodes": 24,
+        "accuracy_pct": 83.19,
+        "ci_lo_pct": 71.91,
+        "ci_hi_pct": 92.92
+      },
+      "ForkedSubagents": {
+        "n_episodes": 24,
+        "accuracy_pct": 70.42,
+        "ci_lo_pct": 58.75,
+        "ci_hi_pct": 81.25
+      },
+      "ContractGate": {
+        "n_episodes": 24,
+        "accuracy_pct": 81.63,
+        "ci_lo_pct": 69.44,
+        "ci_hi_pct": 92.01
+      }
+    }
+  },
+  "hardware_kv_cache": {
+    "bytes_per_elem": 2,
+    "n_parallel": 2,
+    "models": {
+      "SmolLM2-1.7B-Instruct": {
+        "file_name": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+        "architecture": "llama",
+        "block_count": 24,
+        "head_count": 32,
+        "head_count_kv": 32,
+        "embedding_length": 2048,
+        "head_dim": 64,
+        "context_length": 8192
+      },
+      "Llama-3.2-3B-Instruct": {
+        "file_name": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+        "architecture": "llama",
+        "block_count": 28,
+        "head_count": 24,
+        "head_count_kv": 8,
+        "embedding_length": 3072,
+        "head_dim": 128,
+        "context_length": 131072
+      },
+      "Qwen2.5-3B-Instruct": {
+        "file_name": "qwen2.5-3b-instruct-q4_k_m.gguf",
+        "architecture": "qwen2",
+        "block_count": 36,
+        "head_count": 16,
+        "head_count_kv": 2,
+        "embedding_length": 2048,
+        "head_dim": 128,
+        "context_length": 32768
+      }
+    },
+    "per_model_arch_mb": {
+      "SmolLM2-1.7B-Instruct": {
+        "MonolithicFull": 600.0,
+        "SkillMonolithic": 709.5,
+        "SharedTranscriptMAS": 283.84,
+        "FreshProseSubagents": 205.35,
+        "ForkedSubagents": 271.61,
+        "ContractGate": 249.79
+      },
+      "Llama-3.2-3B-Instruct": {
+        "MonolithicFull": 270.81,
+        "SkillMonolithic": 324.62,
+        "SharedTranscriptMAS": 143.39,
+        "FreshProseSubagents": 87.57,
+        "ForkedSubagents": 142.65,
+        "ContractGate": 171.89
+      },
+      "Qwen2.5-3B-Instruct": {
+        "MonolithicFull": 97.05,
+        "SkillMonolithic": 114.62,
+        "SharedTranscriptMAS": 47.88,
+        "FreshProseSubagents": 27.04,
+        "ForkedSubagents": 46.18,
+        "ContractGate": 42.88
+      }
+    },
+    "mean_arch_mb": {
+      "MonolithicFull": 322.62,
+      "SkillMonolithic": 382.91,
+      "SharedTranscriptMAS": 158.37,
+      "FreshProseSubagents": 106.65,
+      "ForkedSubagents": 153.48,
+      "ContractGate": 154.85
+    }
+  }
+}
